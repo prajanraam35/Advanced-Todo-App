@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced To-Do Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="cursor"></div>
+
+<div class="background-animation">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<header>
+
+<div class="profile-card">
+
+<div>
+<h1>Prajan Raam</h1>
+<p>JavaScript To-Do Application</p>
+</div>
+
+</div>
+
+<button id="themeToggle">🌙</button>
+
+</header>
+
+<div class="container">
+
+<h2>Advanced To-Do Manager</h2>
+
+<div class="input-section">
+
+<input
+type="text"
+id="taskInput"
+placeholder="Enter your task..."
+>
+
+<button id="addTask">
+Add Task
+</button>
+
+</div>
+
+<div class="filters">
+
+<button class="filter active" data-filter="all">All</button>
+<button class="filter" data-filter="active">Active</button>
+<button class="filter" data-filter="completed">Completed</button>
+
+</div>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
